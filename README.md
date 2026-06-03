@@ -1,14 +1,35 @@
-# GitHub 入門
+<div align="center">
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+# 🎉 おめでとうございます、Iorin-13 さん！ 🎉
 
-Iorin-13 さん、こんにちは！
+<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
-Mona です。演習の準備ができました。楽しんでください！ 💚
+### 🌟 演習を完了しました！ 🌟
 
-自分のペースで進められるので、必要なときは休憩して大丈夫です。 ☕️
+## 🚀 成果を共有しましょう
 
-[![](https://img.shields.io/badge/演習へ進む-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/Iorin-13/skills-introduction-to-github-ja/issues/1)
+**新しく身につけたスキルを見せて、他の人の学びも後押ししましょう！**
+
+<a href="https://twitter.com/intent/tweet?text=%E3%80%8CGitHub%20%E5%85%A5%E9%96%80%E3%80%8DGitHub%20Skills%20%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E6%BC%94%E7%BF%92%E3%82%92%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FIorin-13%2Fskills-introduction-to-github-ja%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
+</a>
+<a href="https://bsky.app/intent/compose?text=%E3%80%8CGitHub%20%E5%85%A5%E9%96%80%E3%80%8DGitHub%20Skills%20%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E6%BC%94%E7%BF%92%E3%82%92%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FIorin-13%2Fskills-introduction-to-github-ja%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
+</a>
+<a href="https://www.linkedin.com/feed/?shareActive=true&text=%E3%80%8CGitHub%20%E5%85%A5%E9%96%80%E3%80%8DGitHub%20Skills%20%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E6%BC%94%E7%BF%92%E3%82%92%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FIorin-13%2Fskills-introduction-to-github-ja%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
+</a>
+
+### 🎯 次は何をしますか？
+
+**この勢いのまま進みましょう！**
+
+[![](https://img.shields.io/badge/演習に戻る-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/Iorin-13/skills-introduction-to-github-ja/issues/1)
+[![GitHub Skills](https://img.shields.io/badge/GitHub%20Skills%20を見る-000000?style=for-the-badge&logo=github&logoColor=white)](https://learn.github.com/skills)
+
+*何かを作りながら学ぶことほど良い学び方はありません！* 🚀
+
+</div>
 
 ---
 
